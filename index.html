@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!-- 
+Ciao Prof.! 
+Grazie per la correzione ed i consigli.
+Un caro saluto da Luciano 😊
+-->
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeditActive</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="icon" type="image/png" sizes="32x32" href="images/logo-favicon.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/logo-favicon.png">
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <a href="index.html" title="Torna alla Home">
+                <img src="images/meditactive-logo.png" alt="Logo ufficiale azienda MeditActive" border="0">
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#">Team</a></li>
+            <li><a href="#">Servizi</a></li>
+            <li><a href="#">Contatti</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>MeditActive</h1>
+        <p>Guidiamo in un percorso di meditazione quotidiano, favorendo la crescita personale e il benessere
+            mentale.</p>
+    </header>
+
+    <section class="benefits">
+        <div class="benefit" id="rilassamento">
+            <i class="fas fa-spa fa-3x"></i>
+            <h3>Rilassamento</h3>
+            <p>Ridurre stress e tensione quotidiana con pratiche guidate.</p>
+        </div>
+        <div class="benefit" id="focus">
+            <i class="fas fa-bullseye fa-3x"></i>
+            <h3>Focus</h3>
+            <p>Migliorare concentrazione e produttività personale.</p>
+        </div>
+        <div class="benefit" id="crescita">
+            <i class="fas fa-seedling fa-3x"></i>
+            <h3>Crescita</h3>
+            <p>Sviluppare abitudini salutari e raggiungere i tuoi obiettivi.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-icons">
+            <a href="https://www.facebook.com" target="_blank" aria-label="Facebook" title="Vai su Facebook">
+                <i class="fab fa-facebook fa-2x"></i>
+            </a>
+            <a href="https://www.instagram.com" target="_blank" aria-label="Instagram" title="Vai su Instagram">
+                <i class="fab fa-instagram fa-2x"></i>
+            </a>
+            <a href="https://www.linkedin.com" target="_blank" aria-label="LinkedIn" title="Vai su Linkedin">
+                <i class="fab fa-linkedin fa-2x"></i>
+            </a>
+        </div>
+        <p>&copy; 2025 MeditActive. Tutti i diritti riservati.</p>
+    </footer>
+
+    <script>
+        const benefits = document.querySelectorAll('.benefit');
+        window.addEventListener('load', () => {
+            benefits.forEach((b, i) => {
+                setTimeout(() => b.classList.add('show'), i * 150);
+            });
+        });
+    </script>
+</body>
+
+</html>
